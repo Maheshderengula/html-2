@@ -1,0 +1,28 @@
+
+<html>
+
+  <head charset="utf-8" />
+  <title>Karnataka RTO — One Vehicle Lookup</title>
+ 
+</head>
+<body>
+  <h1>Karnataka RTO — One Vehicle Lookup</h1>
+
+  <!-- Search form (non-functional without backend) -->
+  <form action="#" method="get" >
+    <fieldset>
+      <legend>Search vehicle</legend>
+
+      <label for="vehNo">Vehicle number</label><br/>
+      <!-- datalist gives suggestions in modern browsers without JS -->
+      <input type="search" id="vehNo" name="vehNo" list="examples" placeholder="KA.." tabindex="3"><br/>
+      
+      <label for="rto">RTO / Regional Transport Office:</label><br/>
+      <select id="rto" name="rto">
+        <option value="">-- Any --</option> <br>
+        
+
+      <input type="submit" value="Search" tabindex="1" />
+      <input type="reset" value="Clear" tabindex="2"/>
+</body>
+</html>
